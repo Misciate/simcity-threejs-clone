@@ -30,7 +30,7 @@ export class GameUI {
   hideLoadingText() {
     document.getElementById('loading').style.visibility = 'hidden';
   }
-  
+
   /**
    * 
    * @param {*} event 
@@ -68,7 +68,7 @@ export class GameUI {
     document.getElementById('city-name').innerHTML = game.city.name;
     document.getElementById('population-counter').innerHTML = game.city.population;
 
-    const date = new Date('1/1/2023');
+    const date = new Date('1/1/2025');
     date.setDate(date.getDate() + game.city.simTime);
     document.getElementById('sim-time').innerHTML = date.toLocaleDateString();
   }
